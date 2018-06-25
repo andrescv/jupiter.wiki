@@ -1,3 +1,5 @@
+**VSim** supports most of the _RV32IMF_ standard. **_Control and Status Register instructions are not currently supported_**. You can find a list of all the supported instructions below.
+
 RV32I Format [**R**]
 
 | Mnemonic |        Usage       |
@@ -69,8 +71,6 @@ RV32I Format [**J**]
 |:--------:|:--------------:|
 |    jal   | jal rd, target |
 
-***
-
 RV32M Format [**R**]
 
 | Mnemonic |        Usage        |
@@ -83,3 +83,49 @@ RV32M Format [**R**]
 |   divu   |  divu rd, rs1, rs2  |
 |    rem   |   rem rd, rs1, rs2  |
 |   remu   |  remu rd, rs1, rs2  |
+
+RV32F Format [**R**]
+
+|  Mnemonic |           Usage          |
+|:---------:|:------------------------:|
+|  fmv.w.x  |     fmv.w.x frd, rs1     |
+|  fmv.x.w  |     fmv.x.w rd, frs1     |
+|  fcvt.s.w |     fcvt.s.w frd, rs1    |
+| fcvt.s.wu |    fcvt.s.wu frd, rs1    |
+|  fcvt.w.s |     fcvt.w.s rd, frs1    |
+| fcvt.wu.s |    fcvt.wu.s rd, frs1    |
+|   fadd.s  |  fadd.s frd, frs1, frs1  |
+|   fsub.s  |  fsub.s frd, frs1, frs2  |
+|   fmul.s  |  fmul.s frd, frs1, frs2  |
+|   fdiv.s  |  fdiv.s frd, frs1, frs2  |
+|  fsqrt.s  |     fsqrt.s frd, frs1    |
+|  fsgnj.s  |  fsgnj.s frd, frs1, frs2 |
+|  fsgnjn.s | fsgnjn.s frd, frs1, frs2 |
+|  fsgnjx.s | fsgnjx.s frd, frs1, frs2 |
+|   fmin.s  |  fmin.s frd, frs1, frs2  |
+|   fmax.s  |  fmax.s frd, frs1, frs2  |
+|   feq.s   |   feq.s rd, frs1, frs2   |
+|   flt.s   |   flt.s rd, frs1, frs2   |
+|   fle.s   |   fle.s rd, frs1, frs2   |
+|  fclass.s |     fclass.s rd, frs1    |
+
+RV32F Format [**R4**]
+
+| Mnemonic |              Usage             |
+|:--------:|:------------------------------:|
+|  fmadd.s |  fmadd.s frd, frs1, frs2, frs3 |
+|  fmsub.s |  fmsub.s frd, frs1, frs2, frs3 |
+| fnmsub.s | fnmsub.s frd, frs1, frs2, frs3 |
+| fnmadd.s | fnmadd.s frd, frs1, frs2, frs3 |
+
+RV32F Format [**I**]
+
+| Mnemonic |       Usage       |
+|:--------:|:-----------------:|
+|    flw   | flw frd, rs1, imm |
+
+RV32F Format [**S**]
+
+| Mnemonic |        Usage       |
+|:--------:|:------------------:|
+|    fsw   | fsw frs2, rs1, imm |
