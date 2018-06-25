@@ -1,4 +1,4 @@
-**VSim** supports most of the _RV32IMF_ standard. **_Control and Status Register instructions are not currently supported_**. You can find a list of all the supported instructions below.
+**VSim** supports most of the _RV32IMF_ standard. **_Control and Status Register instructions are not currently supported_**. You can find a list of all the **75** supported instructions below.
 
 RV32I Format [**R**]
 
