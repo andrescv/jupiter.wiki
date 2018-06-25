@@ -1,16 +1,70 @@
 RV32I Format [**R**]
 
-| Mnemonic |        Usage       |                        Description                        |
-|:--------:|:------------------:|:---------------------------------------------------------:|
-|    sll   |  sll rd, rs1, rs2  |               x[rd] = x[rs1] << x[rs2][4:0]               |
-|    srl   |  srl rd, rs1, rs2  |    x[rd] = x[rs1] >>> x[rs2][4:0] (logical shift right)   |
-|    sra   |  sra rd, rs1, rs2  |   x[rd] = x[rs1] >> x[rs2][4:0] (arithmetic shift right)  |
-|    add   |  add rd, rs1, rs2  |       x[rd] = x[rs1] + x[rs2] (overflow is ignored)       |
-|    sub   |  sub rd, rs1, rs2  |       x[rd] = x[rs1] - x[rs2] (overflow is ignored)       |
-|    xor   |  xor rd, rs1, rs2  |                  x[rd] = x[rs1] ^ x[rs2]                  |
-|    or    |   or rd, rs1, rs2  |                  x[rd] = x[rs1] | x[rs2]                  |
-|    and   |  and rd, rs1, rs2  |                  x[rd] = x[rs1] & x[rs2]                  |
-|    slt   |  slt rd, rs1, rs2  |  x[rd] = 1 if x[rs1] < x[rs2] else 0  (signed comparison) |
-|   sltiu  | sltiu rd, rs1, rs2 | x[rd] = 1 if x[rs1] < x[rs2] else 0 (unsigned comparison) |
+| Mnemonic |        Usage       |
+|:--------:|:------------------:|
+|    sll   |  sll rd, rs1, rs2  |
+|    srl   |  srl rd, rs1, rs2  |
+|    sra   |  sra rd, rs1, rs2  |
+|    add   |  add rd, rs1, rs2  |
+|    sub   |  sub rd, rs1, rs2  |
+|    xor   |  xor rd, rs1, rs2  |
+|    or    |   or rd, rs1, rs2  |
+|    and   |  and rd, rs1, rs2  |
+|    slt   |  slt rd, rs1, rs2  |
+|   sltiu  | sltiu rd, rs1, rs2 |
 
 RV32I Format [**I**]
+
+| Mnemonic |        Usage        |
+|:--------:|:-------------------:|
+|   slli   | slli rd, rs1, shamt |
+|   srli   | srli rd, rs1, shamt |
+|    sra   |  sra rd, rs1, shamt |
+|   addi   |  addi rd, rs1, imm  |
+|   xori   |  xori rd, rs1, imm  |
+|    ori   |   ori rd, rs1, imm  |
+|   andi   |  andi rd, rs1, imm  |
+|   slti   |  slti rd, rs1, imm  |
+|   sltiu  |  sltiu rd, rs1, imm |
+|   jalr   |  jalr rd, rs1, imm  |
+|   fence  |        fence        |
+|  fence.i |       fence.i       |
+|   ecall  |        ecall        |
+|  ebreak  |        ebreak       |
+|    lb    |  lb rd, offset(rs1) |
+|    lbu   | lbu rd, offset(rs1) |
+|    lh    |  lh rd, offset(rs1) |
+|    lhu   | lhu rd, offset(rs1) |
+|    lw    |  lw rd, offset(rs1) |
+
+RV32I Format [**S**]
+
+| Mnemonic |        Usage        |
+|:--------:|:-------------------:|
+|    sb    | sb rs2, offset(rs1) |
+|    sh    | sh rs2, offset(rs1) |
+|    sw    | sw rs2, offset(rs1) |
+
+RV32I Format [**B**]
+
+| Mnemonic |         Usage         |
+|:--------:|:---------------------:|
+|    beq   |  beq rs1, rs2, offset |
+|    bne   |  bne rs1, rs2, offset |
+|    blt   |  blt rs1, rs2, offset |
+|    bge   |  bge rs1, rs2, offset |
+|   bltu   | bltu rs1, rs2, offset |
+|   bgeu   | bgeu rs1, rs2, offset |
+
+RV32I Format [**U**]
+
+| Mnemonic |     Usage     |
+|:--------:|:-------------:|
+|    lui   |  lui rd, imm  |
+|   auipc  | auipc rd, imm |
+
+RV32I Format [**J**]
+
+| Mnemonic |      Usage     |
+|:--------:|:--------------:|
+|    jal   | jal rd, target |
