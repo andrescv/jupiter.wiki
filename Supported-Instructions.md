@@ -68,3 +68,18 @@ RV32I Format [**J**]
 | Mnemonic |      Usage     |
 |:--------:|:--------------:|
 |    jal   | jal rd, target |
+
+***
+
+RV32M Format [**R**]
+
+| Mnemonic |        Usage        |
+|:--------:|:-------------------:|
+|    mul   |   mul rd, rs1, rs2  |
+|   mulh   |  mulh rd, rs1, rs2  |
+|  mulhsu  | mulhsu rd, rs1, rs2 |
+|   mulhu  |  mulhu rd, rs1, rs2 |
+|    div   |   div rd, rs1, rs2  |
+|   divu   |  divu rd, rs1, rs2  |
+|    rem   |   rem rd, rs1, rs2  |
+|   remu   |  remu rd, rs1, rs2  |
