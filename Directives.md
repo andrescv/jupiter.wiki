@@ -2,7 +2,7 @@ The following table lists assembler directives:
 
 | Directive |           Arguments          |                           Description                          |
 |:---------:|:----------------------------:|:--------------------------------------------------------------:|
-|   .zero   |          integer > 0         |                           zero bytes                           |
+|   .zero   |           expr > 0           |                           zero bytes                           |
 |  .asciiz  |           "string"           |         emit null terminated string alias for (.string)        |
 |  .string  |           "string"           |                   emit null terminated string                  |
 |   .byte   |        expr [, expr]*        |                   8-bit comma separated words                  |
@@ -17,3 +17,29 @@ The following table lists assembler directives:
 |   .data   |                              |      emit .data section (if not present) and make current      |
 |  .rodata  |                              |     emit .rodata section (if not present) and make current     |
 |    .bss   |                              |      emit .bss section (if not present) and make current       |
+
+Where expr follows the next grammar
+
+```
+expr  ::= expr + expr
+       |  expr - expr
+       |  expr * expr
+       |  expr / expr
+       |  expr % expr
+       |  expr << expr
+       |  expr >>> expr
+       |  expr >> expr
+       |  expr & expr
+       |  expr | expr
+       |  expr ^ expr
+       |  (expr)
+       | -expr
+       | +expr
+       | ~expr
+       | Const
+       ;
+
+Const ::= <integer>
+       |  <character>
+       ;
+```
