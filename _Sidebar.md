@@ -1,1 +1,1 @@
-* Home
+* [Basic Usage](https://github.com/andrescv/VSim/wiki/Basic-Usage)
