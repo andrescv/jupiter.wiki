@@ -32,7 +32,7 @@ because this program is using the `read int` environmental call, the program ask
 </a>
 </p>
 
-And that is the basic usage of **VSim** simulator, you can also assemble and simulate several files at the same time, the only restriction is that you always have to define a global `main` label, even if it is a single file as this tells VSim where to start the simulation.
+And that is the basic usage of the **VSim** simulator, you can also assemble and simulate several files at the same time, the only restriction is that you always have to define a global `main` label, even if it is a single file as this tells VSim where to start the simulation.
 
 Now you can try different flags, for example the `-debug` to start the debugger.
 
