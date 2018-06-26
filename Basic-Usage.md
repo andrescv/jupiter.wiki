@@ -36,11 +36,11 @@ And that is the basic usage of **VSim** simulator, you can also assemble and sim
 
 Now you can try different flags, for example the `-debug` to start the debugger.
 
-### Additional material
+### Additional links
 
 * [The RISC-V Reader](http://riscbook.com) [David Patterson, Andrew Waterman, 1st edition]
 * [VSim Debugger](#)
-* [VSim Supported Instructions](#)
-* [VSim Supported Pseudoinstructions](#)
-* [VSim Supported Ecalls](#)
-* [VSim Supported Assembler Directives](#)
+* [VSim Supported Instructions](https://github.com/andrescv/VSim/wiki/Supported-Instructions)
+* [VSim Supported Pseudoinstructions](https://github.com/andrescv/VSim/wiki/Pseudoinstructions)
+* [VSim Supported Ecalls](https://github.com/andrescv/VSim/wiki/Environmental-Calls)
+* [VSim Supported Assembler Directives](https://github.com/andrescv/VSim/wiki/Directives)
