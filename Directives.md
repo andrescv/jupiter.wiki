@@ -18,7 +18,7 @@ The following table lists assembler directives:
 |  .rodata  |                              |     emit .rodata section (if not present) and make current     |
 |    .bss   |                              |      emit .bss section (if not present) and make current       |
 
-Where expr follows the next grammar
+Where `expr` follows the next BNF grammar
 
 ```
 expr  ::= expr + expr
