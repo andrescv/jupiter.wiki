@@ -20,7 +20,7 @@ Now we can try a real example, the legendary [fibonacci](https://raw.githubuserc
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/andrescv/VSim/master/assets/usage_2.png?token=APNO8kDjjVM6aEmixsW4DNQjVScg8wazks5bOtuQwA%3D%3D">
-<img src="https://raw.githubusercontent.com/andrescv/VSim/master/assets/usage_2.png?token=APNO8kDjjVM6aEmixsW4DNQjVScg8wazks5bOtuQwA%3D%3D" alt="fibonacci result 1" width="50%">
+<img src="https://raw.githubusercontent.com/andrescv/VSim/master/assets/usage_2.png?token=APNO8kDjjVM6aEmixsW4DNQjVScg8wazks5bOtuQwA%3D%3D" alt="fibonacci result 1" width="60%">
 </a>
 </p>
 
@@ -28,7 +28,7 @@ enter for example 9 and the result will be:
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/andrescv/VSim/master/assets/usage_3.png?token=APNO8rg4qDaO4zU19rgQocv9G6-PuSc2ks5bOtwnwA%3D%3D">
-<img src="https://raw.githubusercontent.com/andrescv/VSim/master/assets/usage_3.png?token=APNO8rg4qDaO4zU19rgQocv9G6-PuSc2ks5bOtwnwA%3D%3D" alt="fibonacci result 2" width="50%">
+<img src="https://raw.githubusercontent.com/andrescv/VSim/master/assets/usage_3.png?token=APNO8rg4qDaO4zU19rgQocv9G6-PuSc2ks5bOtwnwA%3D%3D" alt="fibonacci result 2" width="60%">
 </a>
 </p>
 
