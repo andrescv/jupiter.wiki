@@ -6,7 +6,7 @@
 
 :small_orange_diamond: [**Supported Instructions**](https://github.com/andrescv/VSim/wiki/Supported-Instructions)
 
-:small_orange_diamond: [**Supported Pseudoinstructions**](https://github.com/andrescv/VSim/wiki/Pseudoinstructions)
+:small_orange_diamond: [**Pseudoinstructions**](https://github.com/andrescv/VSim/wiki/Pseudoinstructions)
 
 :small_orange_diamond: [**Supported Directives**](https://github.com/andrescv/VSim/wiki/Directives)
 
