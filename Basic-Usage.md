@@ -1,0 +1,1 @@
+**VSim** is a simple RISC-V assembler and runtime simulator, after it has been installed, you can get familiar with the CLI opening a terminal and putting the following `vsim -h` and that will display the following:
