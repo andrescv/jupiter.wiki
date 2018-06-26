@@ -3,3 +3,8 @@
 </p>
 
 ### User Guide
+
+* [Supported Instructions](https://github.com/andrescv/VSim/wiki/Supported-Instructions)
+* [Supported Pseudos](https://github.com/andrescv/VSim/wiki/Pseudoinstructions)
+* [Supported Directives](https://github.com/andrescv/VSim/wiki/Directives)
+* [Supported Ecalls](https://github.com/andrescv/VSim/wiki/Environmental-Calls)
