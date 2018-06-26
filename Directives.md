@@ -1,4 +1,4 @@
-The following table lists assembler directives:
+**VSim** supports the following assembler directives:
 
 | Directive |           Arguments          |                           Description                          |
 |:---------:|:----------------------------:|:--------------------------------------------------------------:|
