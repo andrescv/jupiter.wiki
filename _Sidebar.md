@@ -1,5 +1,7 @@
 ### Table of Contents :clipboard:
 
+:small_orange_diamond: [**Installation**](https://github.com/andrescv/VSim/wiki/Installation)
+
 :small_orange_diamond: [**Basic Usage**](https://github.com/andrescv/VSim/wiki/Basic-Usage)
 
 :small_orange_diamond: [**Debugger**](https://github.com/andrescv/VSim/wiki/Debugger)
