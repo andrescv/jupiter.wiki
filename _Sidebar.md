@@ -1,4 +1,4 @@
-### Table of Contents
+### Table of Contents :clipboard:
 
 :white_square_button: [**Basic Usage**](https://github.com/andrescv/VSim/wiki/Basic-Usage)
 
