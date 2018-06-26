@@ -3,8 +3,8 @@
 | Mnemonic |          Usage          |             Meaning             |
 |:--------:|:-----------------------:|:-------------------------------:|
 |    la    |      la rd, symbol      |           Load Address          |
-| l{b|h|w} |   l{b|h|w} rd, symbol   |           Load Global           |
-| s{b|h|w} | s{b|h|w} rd, symbol, rt |           Store Global          |
+| l[b,h,w] |   l[b,h,w] rd, symbol   |           Load Global           |
+| s[b,h,w] | s[b,h,w] rd, symbol, rt |           Store Global          |
 |    flw   |    flw rd, symbol, rt   |    Floating-point load global   |
 |    fsw   |    fsw rd, symbol, rt   |   Floating-point store global   |
 |    nop   |           nop           |           No operation          |
