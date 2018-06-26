@@ -1,4 +1,4 @@
-**VSim** is a simple RISC-V assembler and runtime simulator, after it has been installed, you can get familiar with the CLI opening a terminal and putting the following: `vsim -h` and that will display something like:
+**VSim** is a simple RISC-V assembler and runtime simulator inspired by _SPIM_, after it has been installed, you can get familiar with the CLI opening a terminal and putting the following: `vsim -h`, that will display something like:
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/andrescv/VSim/master/assets/usage_1.png?token=APNO8oORDfFglB-QIyss2VnrJZsXJephks5bOtGcwA%3D%3D">
@@ -16,7 +16,7 @@ As you can see there are some flags that you can pass to the simulator, for exam
 | -nocolor |    do not colorize output [only on linux :(]   |
 |  -debug  |                 start debugger                 |
 
-Now we can try a real example, the legendary [fibonacci](https://raw.githubusercontent.com/andrescv/VSim/master/examples/fibonacci.s?token=APNO8juUT_ADX5FllGm2RSzcSJSvGsiKks5bOtn9wA%3D%3D) program. To test it enter the following in the terminal `vsim fibonacci.s` and the expected output will be:
+Now we can try a real example, the legendary [fibonacci](https://raw.githubusercontent.com/andrescv/VSim/master/examples/fibonacci.s?token=APNO8juUT_ADX5FllGm2RSzcSJSvGsiKks5bOtn9wA%3D%3D) program. To test it enter the following in the terminal: `vsim fibonacci.s` and the expected output will be:
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/andrescv/VSim/master/assets/usage_2.png?token=APNO8kDjjVM6aEmixsW4DNQjVScg8wazks5bOtuQwA%3D%3D">
@@ -24,7 +24,7 @@ Now we can try a real example, the legendary [fibonacci](https://raw.githubuserc
 </a>
 </p>
 
-enter for example 9 and the result will be:
+because this program is using the `read int` environmental call, the program asks you to enter a number, you can enter for example the number 9 and the result will be:
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/andrescv/VSim/master/assets/usage_3.png?token=APNO8rg4qDaO4zU19rgQocv9G6-PuSc2ks5bOtwnwA%3D%3D">
@@ -32,4 +32,4 @@ enter for example 9 and the result will be:
 </a>
 </p>
 
-And that is the basic usage of **VSim** simulator, you can also assemble and simulate several files at the same time, the only restriction is that you always have to define a global main label even if it is a single file as this tells VSim where to start the simulation...
+And that is the basic usage of **VSim** simulator, you can also assemble and simulate several files at the same time, the only restriction is that you always have to define a global `main` label, even if it is a single file as this tells VSim where to start the simulation...
